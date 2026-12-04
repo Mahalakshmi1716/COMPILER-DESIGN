@@ -1,0 +1,548 @@
+## **Zoho Creator – Experiments 1 to 6**
+
+Last-minute revision – Form fields to remember
+
+### **1. Simple Cloud Software Application – Student Management System**
+
+1. Student Name
+2. Register Number
+3. Department
+4. Year
+5. Email
+6. Phone Number
+7. Address
+
+### **2. Flight Reservation System**
+
+1. Passenger Name
+2. Email
+3. Phone Number
+4. From
+5. To
+6. Travel Date
+7. Flight Name
+8. Number of Seats
+9. Ticket Class
+
+### **3. Property Buying and Rental in Chennai**
+
+1. Customer Name
+2. Phone Number
+3. Email
+4. Location
+5. Property Type
+6. Buy / Rent
+7. Price
+8. Number of Bedrooms
+9. Address
+
+### **4. Car Booking Reservation**
+
+1. Customer Name
+2. Phone Number
+3. Email
+4. Car Model
+5. Pickup Location
+6. Drop Location
+7. Pickup Date
+8. Return Date
+9. Car Type
+
+### **5. SIMATS Library Book Reservation**
+
+1. Student Name
+2. Register Number
+3. Department
+4. Book Name
+5. Author Name
+6. Book ID
+7. Reservation Date
+8. Return Date
+9. Availability
+
+### **6. Product Selling**
+
+1. Customer Name
+2. Email
+3. Phone Number
+4. Product Name
+5. Product Category
+6. Product Price
+7. Quantity
+8. Delivery Address
+9. Payment Method (Cash on Delivery / Online Payment)
+
+**Remember:** Each experiment-ku Zoho Creator-la application create panni, above fields use panni form create pannanum. These are suggested form fields for revision.
+
+
+
+
+7. Install Type-2 Hypervisor and Create VM
+- Software: VMware Workstation
+- OS: Ubuntu / Tiny OS
+- Install VMware Workstation
+- Download OS ISO file
+- Create New Virtual Machine
+- Configure basic settings
+- Launch the VM
+8. Create VM with Specific Configuration
+- Software: VMware Workstation
+- OS: Ubuntu / Tiny OS
+- CPU: 1 Core
+- RAM: 2 GB
+- Storage: 15 GB
+- Create and launch VM
+9. Create Virtual Hard Disk
+- Software: VMware Workstation
+- Right-click VM → Settings
+- Add Hardware → SCSI
+- Create New Virtual Disk
+- Disk Size: 2 GB
+- Select Split Virtual Disk into Multiple Files
+- Give file name → Finish
+10. Create VM Snapshot
+- Software: VMware Workstation
+- Create files on Desktop
+- Select VM → Snapshot
+- Click Take Snapshot
+- Snapshot will be created
+- Test by loading the previous version
+11. Clone a Virtual Machine
+- Software: VMware Workstation
+- Go to VM → Manage → Clone
+- Click Clone
+- Select Full Clone
+- Complete cloning
+- Open the cloned VM
+12. Change Hardware Compatibility of a VM
+- Software: VMware Workstation
+- Select an already created VM
+- Shut down the VM
+- Select VM → VM menu
+- Click Manage → Change Hardware Compatibility
+- Click Next
+- Select the required Hardware Compatibility version
+- Click Next → Finish
+- Open the VM and check whether it works
+
+
+
+
+
+13. Create a Resource Group (IaaS)
+- Software: Microsoft Azure
+- Open Azure Portal
+- Search Resource Groups
+- Click Create
+- Select Subscription
+- Enter Resource Group Name
+- Select Region
+- Click Review + Create
+- Click Create
+- Resource Group will be created
+14. Create a Virtual Machine (IaaS)
+- Software: Microsoft Azure
+- Search Virtual Machines
+- Click Create → Azure Virtual Machine
+- Select Subscription and Resource Group
+- Enter Virtual Machine Name
+- Select Region
+- Choose Operating System (Windows / Linux)
+- Select required CPU and RAM size
+- Enter Username and Password
+- Click Review + Create
+- Click Create
+- Virtual Machine will be deployed
+15. Connect to Virtual Machine (Remote Connection)
+- Software: Microsoft Azure
+- Open Virtual Machines
+- Select the created VM
+- Click Connect
+- Select RDP (for Windows VM)
+- Click Download RDP File
+- Open the downloaded RDP file
+- Enter Username and Password
+- Click Connect
+- VM will open on your desktop
+16. Create and Configure a VM Image (PaaS)
+- Software: Microsoft Azure
+- Open Azure Portal
+- Search App Services
+- Click Create → Web App
+- Select Subscription and Resource Group
+- Enter Web App Name
+- Select Region
+- Choose Runtime Stack
+- Select Operating System (Linux / Windows)
+- Click Review + Create
+- Click Create
+- Web App will be deployed
+Note: The manual labels this as PaaS and mentions a VM image, but the detailed steps for Experiment 16 are not clearly provided. These are the Azure App Service steps for creating a cloud application.
+17. Create and Host a Simple Web Application (PaaS)
+- Software: Microsoft Azure
+- Create a simple web application using Python or Java
+- Open Azure Portal
+- Search App Services
+- Click Create → Web App
+- Enter Resource Group and Web App Name
+- Select Region and Runtime Stack
+- Click Review + Create
+- Click Create
+- Open the created Web App
+- Deploy the Python / Java application
+- Open the application URL
+- Web application will run in the cloud
+18. Demonstrate Storage as a Service (SaaS)
+- Software: Microsoft Azure
+- Open Azure Portal
+- Search Storage Accounts
+- Click Create
+- Select Subscription and Resource Group
+- Enter Storage Account Name
+- Select Region
+- Click Review + Create
+- Click Create
+- Storage Account will be created
+Note: The experiment list mentions creating and configuring a VM image, but the detailed procedure for Experiment 18 is not available in the manual text I could retrieve. These are basic Azure Storage Account creation steps.
+19. Create Storage Service and Check Public Accessibility
+- Software: Microsoft Azure
+- Open Azure Portal
+- Search Storage Accounts
+- Click Create
+- Enter Resource Group and Storage Account Name
+- Select Region
+- Click Review + Create → Create
+- Open the created Storage Account
+- Go to Static Website
+- Enable Static Website
+- Enter Index Document Name (index.html)
+- Enter Error Document Name (error.html)
+- Go to Storage Browser → Blob Containers → $web
+- Upload both HTML files
+- Go to Static Website again
+- Open the Primary Endpoint link
+- Website will be displayed publicly
+20. Create Database as a Service (DaaS)
+- Software: Microsoft Azure
+- Open Azure Portal
+- Search SQL Databases
+- Click Create
+- Select Subscription and Resource Group
+- Enter Database Name
+- Create a New SQL Server
+- Enter Server Name, Username and Password
+- Select Required Database Size
+- Click Review + Create
+- Click Create
+- SQL Database will be deployed
+Note: Experiment 20's detailed procedure is not clearly available in the manual. These are basic Azure SQL Database creation steps based on its DaaS objective.
+21. Create SQL Database and Perform Basic Query (DaaS)
+- Software: Microsoft Azure
+- Open Azure Portal
+- Search SQL Databases
+- Create a SQL Database
+- Select Resource Group and enter Server Name
+- Go to Networking
+- Enable Allow Azure Services and Resources to Access This Server
+- Go to Additional Settings
+- Select Sample
+- Click Review + Create → Create
+- Open the created SQL Database
+- Go to Query Editor
+- Login using SQL Server credentials
+- View the available tables
+- Enter and execute a SQL query
+Example query:
+SELECT * FROM SalesLT.Customer;
+
+
+- Query result will be displayed
+
+
+
+
+
+Okay! 😊 I got your uploaded text. It contains **Experiments 22, 23 and 24**. I'll explain them in the same simple format as Experiments 7–12.
+
+# **Experiment 22 – Basic Configuration Setup for Hadoop 2.x**
+
+**Aim:** Create Hadoop user (`hduser`) and configure SSH localhost.
+
+\- Software: **Ubuntu / Linux, Java JDK, SSH, Hadoop 2.7.2**
+
+### **Step 1 – Update System**
+
+Open Terminal and type:
+
+```
+sudo apt-get update
+```
+
+### **Step 2 – Install Java**
+
+```
+sudo apt-get install default-jdk
+java -version
+```
+
+### **Step 3 – Create Hadoop User**
+
+```
+sudo addgroup hadoop
+sudo adduser --ingroup hadoop hduser
+sudo adduser hduser sudo
+```
+
+### **Step 4 – Install SSH**
+
+```
+sudo apt-get install ssh
+su hduser
+ssh-keygen -t rsa -P ""
+```
+
+Press Enter for the default file location.
+
+### **Step 5 – Configure SSH**
+
+```
+cat $HOME/.ssh/id_rsa.pub >> $HOME/.ssh/authorized_keys
+```
+
+### **Step 6 – Check SSH**
+
+```
+ssh localhost
+```
+
+### **Step 7 – Install Hadoop**
+
+- Extract Hadoop 2.7.2 file.
+- Create Hadoop folder.
+- Move Hadoop folder to `/usr/local/hadoop`.
+- Give read and write permission to `hduser`.
+
+```
+sudo tar xvzf hadoop-2.7.2.tar.gz
+sudo mkdir -p /usr/local/hadoop
+sudo mv hadoop-2.7.2 /usr/local/hadoop
+sudo chown -R hduser:hadoop /usr/local/hadoop
+```
+
+# **Experiment 23 – Install Hadoop 2.x and Configure NameNode and DataNode**
+
+**Aim:** Install Hadoop and configure NameNode and DataNode.
+
+\- Software: **Ubuntu, Java JDK, SSH, Hadoop 2.7.2**
+
+### **Step 1 – Configure Environment Variables**
+
+Open Terminal:
+
+```
+sudo nano ~/.bashrc
+```
+
+Add Hadoop environment variables at the end of the file:
+
+```
+export JAVA_HOME=/usr/lib/jvm/java-8-oracle
+export HADOOP_HOME=/usr/local/hadoop/hadoop-2.7.2
+export PATH=$PATH:$HADOOP_HOME/bin
+export PATH=$PATH:$HADOOP_HOME/sbin
+```
+
+Save the file.
+
+### **Step 2 – Configure Hadoop Files**
+
+```
+cd /usr/local/hadoop/hadoop-2.7.2/etc/hadoop/
+sudo nano hadoop-env.sh
+```
+
+Set the Java path in the file.
+
+### **Step 3 – Create NameNode and DataNode Folders**
+
+```
+sudo mkdir -p /usr/local/hadoop_tmp/hdfs/namenode
+sudo mkdir -p /usr/local/hadoop_tmp/hdfs/datanode
+sudo chown -R hduser:hadoop /usr/local/hadoop_tmp
+```
+
+### **Step 4 – Edit Configuration Files**
+
+Open and configure these files:
+
+- `hdfs-site.xml`
+- `core-site.xml`
+- `yarn-site.xml`
+- `mapred-site.xml`
+
+Enter the configuration values given in the lab manual.
+
+Important settings:
+
+| File            | Configuration                     |
+| --------------- | --------------------------------- |
+| hdfs-site.xml   | NameNode and DataNode directories |
+| core-site.xml   | `hdfs://localhost:9000`           |
+| yarn-site.xml   | MapReduce shuffle service         |
+| mapred-site.xml | `mapreduce.framework.name = yarn` |
+
+### **Step 5 – Format Hadoop File System**
+
+```
+cd /usr/local/hadoop/hadoop-2.7.2/bin
+hadoop namenode -format
+```
+
+### **Step 6 – Start Hadoop Services**
+
+```
+cd /usr/local/hadoop/hadoop-2.7.2/sbin
+start-dfs.sh
+start-yarn.sh
+jps
+```
+
+### **Step 7 – Check Hadoop in Browser**
+
+Open these URLs:
+
+- `http://localhost:8088` – Hadoop Applications
+- `http://localhost:50070` – NameNode
+
+### **Step 8 – Stop Hadoop**
+
+```
+stop-dfs.sh
+stop-yarn.sh
+```
+
+# **Experiment 24 – Perform MapReduce Program for Word Count**
+
+**Aim:** Launch Hadoop and perform a Word Count program.
+
+\- Software: **Ubuntu, Hadoop 2.7.2, Java JDK, Eclipse IDE**
+
+### **Step 1 – Open Terminal**
+
+```
+su hduser
+```
+
+### **Step 2 – Start Hadoop Services**
+
+```
+cd /usr/local/hadoop/hadoop-2.7.2/sbin
+start-dfs.sh
+start-yarn.sh
+jps
+```
+
+### **Step 3 – Check Hadoop in Browser**
+
+- `http://localhost:8088`
+- `http://localhost:50070`
+
+### **Step 4 – Create Input File**
+
+```
+cd Desktop
+mkdir inputdata
+cd inputdata
+echo "Hai Hello How are you" >> hello.txt
+```
+
+### **Step 5 – Upload File to Hadoop**
+
+```
+hadoop fs -copyFromLocal /home/hduser/Desktop/inputdata/hello.txt /folder/hduser
+```
+
+### **Step 6 – Open Eclipse IDE**
+
+- Open Eclipse.
+- Create a new Java Project.
+- Enter project name: `WordCount`.
+- Click Finish.
+
+### **Step 7 – Add Hadoop JAR Files**
+
+- Right-click the project.
+- Select Properties.
+- Click Java Build Path.
+- Open Libraries tab.
+- Click Add External JARs.
+- Select Hadoop JAR files from the Hadoop folders.
+- Click Apply and Close.
+
+### **Step 8 – Create Three Java Files**
+
+Create these files:
+
+1. `WordCount.java`
+2. `WordCountMapper.java`
+3. `WordCountReducer.java`
+
+- Write the respective MapReduce code in each file.
+- Save all files.
+
+### **Step 9 – Create Run Configuration**
+
+- Click Run.
+- Select Run Configurations.
+- Create New Configuration.
+- Enter input and output arguments.
+- Click Apply.
+
+### **Step 10 – Export JAR File**
+
+- Click File → Export.
+- Select Java → Runnable JAR File.
+- Select the Run Configuration.
+- Choose destination.
+- Select Extract Required Libraries into generated JAR.
+- Click Finish.
+
+### **Step 11 – Execute Word Count Program**
+
+```
+hadoop jar wordcount.jar /usr/local/hadoop/input /usr/local/hadoop/output
+```
+
+### **Step 12 – View Output**
+
+```
+hdfs dfs -cat /usr/local/hadoop/output/part-r-00000
+```
+
+The word count result will be displayed.
+
+### **Step 13 – Delete Output Folder**
+
+```
+hdfs dfs -rm -R /usr/local/hadoop/output
+```
+
+## **Quick Revision – 22 to 24**
+
+| Experiment | Main purpose                    |
+| ---------- | ------------------------------- |
+| 22         | Create hduser and configure SSH |
+| 23         | Configure NameNode and DataNode |
+| 24         | Execute MapReduce Word Count    |
+
+**Easy memory trick:**
+
+- Exp 22 – User + SSH + Hadoop installation
+- Exp 23 – Configuration + Format + Start Hadoop
+- Exp 24 – Input file + Java program + Word Count output
+
+Note: These steps follow the uploaded lab text. Some commands and paths in the manual may need adjustment depending on your Ubuntu and Hadoop installation. In particular, the Java 8 Oracle path may differ.
+
+## **Experiment 25**
+
+Your uploaded text ends at Experiment 24. **Experiment 25 content isn't included.** Send the last experiment page as a screenshot, and I'll prepare it in the same simple format.
